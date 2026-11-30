@@ -1,0 +1,95 @@
+unit,lesson,word,meaning,phrase
+
+1,1,grow,生长，成长，动词，变单三grows,变过去式grew
+1,1,tomato,西红柿，番茄|形近区分potato土豆,复数tomatoes
+1,1,about,大约，大概；关于,短语about two months ago
+1,1,ago,以前；在...之前
+1,1,plant,v.种植；n.植物,过去式planted
+1,1,little,小的,同义词small，反义词big
+1,1,but,然而；但是
+1,1,yesterday,昨天
+1,2,year,年级；年,复数years，短语happy new year新年
+1,2,panda,熊猫,复数pandas
+1,2,last year,去年,一般用于过去时态，出现时动词要用过去式
+1,2,give,赠送；给,过去式gave
+1,2,say,说，讲,过去式said，单三says
+1,3,problem,难题，困难，问题,复数problems
+1,3,voice,嗓音,形近noise
+1,3,make fun of,嘲弄，取笑,是短语，由3个单词组成
+1,3,noise,噪音,形近voice
+1,3,evening,晚会；晚上,短语in the eveing在晚上，介词in重要
+1,3,week,星期,短语three weeks ago三周前
+1,3,also,而且，也
+1,3,tell,告诉,过去式told
+
+2,1,now,现在,形近new
+2,1,then,那时；然后
+2,1,in the past,过去,介词in考察
+2,1,space,太空,短语in the space在太空
+2,1,come true,实现
+2,2,change,变化；改变
+2,2,village,村庄
+2,2,only,仅有的,only one仅有的一个，唯一
+2,2,dirty,脏的
+2,2,road,道路,名词，复数roads
+2,3,happen,发生,过去式happened
+2,3,band,乐队，管乐队
+2,3,difficult,难的；困难的
+2,3,give up,认输
+2,3,at last,终于
+2,3,famous,著名的，有名的
+2,3,work,作品
+
+3,1,Mars,火星
+3,1,VR glasses,虚拟现实眼镜
+3,1,space station,空间站
+3,1,astronaut,宇航员,复数astronauts
+3,2,know,知道，了解,过去式knew
+3,2,train,训练,过去式trained
+3,2,top,顶级的；顶端
+3,2,taikonaut,中国航天员,形近astronaut
+3,2,more than,超过
+3,3,moon,月亮
+3,3,same,相同的,短语the same smile，same前要加the
+3,3,face,脸，面孔
+3,3,half,一半的
+3,3,smile,n.笑容；笑v.微笑,作动词的时候，过去式smiled
+3,3,light,光，光亮
+
+4,1,London,伦敦,英国首都
+4,1,the London Eye,“伦敦之眼”摩天轮,一个地标景点
+4,1,fish and chips,炸鱼薯条
+4,1,dish,菜，菜肴
+4,2,Europe,欧洲
+4,2,the Tower of London,伦敦塔
+4,2,Paris,巴黎,法国首都
+4,2,Brussels,布鲁塞尔,比利时的首都
+4,2,hundred,百,短语a hundred 100，短语two hundred years(前有数词，hundred不加s)，短语hundreds of数百，许多 hundred加s
+4,3,photo,照片，相片,复数photos
+4,3,Australia,澳大利亚
+4,3,glass,玻璃,复数glasses
+4,3,Africa,非洲
+4,3,Bolivia,玻利维亚
+4,3,wonderful,精彩的，绝妙的；令人惊奇的
+4,3,Mont Blanc,勃朗峰
+4,3,doll's house,玩具小屋
+
+5,1,painting,绘画，油画
+5,1,use,使用，利用,use sth. to do sth.
+5,1,brush,画笔
+5,1,paper,纸
+5,1,ink stone,砚台
+5,1,Peking opera,京剧
+5,1,symbol,象征，符号,a symbol of ...的象征
+5,1,face painting,脸谱
+5,1,paper-cutting,剪纸
+5,1,put up,张贴；搭建
+5,1,wish,愿望,Best wishes to you.最好的祝福给你|wish sb sth祝你...（不加to）
+5,2,see,看见，看到|过去式sew,短语see a dotor(看医生，不是看见医生) see you (再见) I see(我明白了)
+5,2,move,移动,过去式moved move to sp
+5,2,close to,靠近
+5,2,interesting,有趣的,interet n.兴趣
+5,2,because of,由于，因为,because也是因为，because of + 名词/代词；because + 句子
+5,3,artist,艺术家,art艺术
+5,3,poster,海报，招贴画
+5,3,handwriting,笔迹
